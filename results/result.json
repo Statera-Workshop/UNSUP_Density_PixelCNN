@@ -1,0 +1,17 @@
+{
+ "name": "unsb_pixelcnn",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, below the independent-pixel reference",
+ "metric": "test NLL (nats / pixel, 16 levels)",
+ "value": 0.7474,
+ "chance": 1.8393,
+ "first10_loss": 1.11714,
+ "last10_loss": 0.74694,
+ "gpu_h": 0.003,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:04",
+ "notes": "PixelCNN (van den Oord et al. 2016): masked convolutions (A then 5 x B, 64 channels), 16-way softmax per pixel on 16 x 16 crops quantised to 16 levels; 4000 steps; seed 777"
+}
